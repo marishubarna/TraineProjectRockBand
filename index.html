@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="shortcut icon" href="images/Logo.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <title>G&G</title>
+  </head>
+  <body>
+    <header>
+      <h1>G&G</h1>
+      <ul id="MenuList"></ul>
+    </header>
+    <main>
+      <div class="displayCenter">
+        <h1 class="Montserrat">Гурт &lt;&lt;Грим та Грім&gt;&gt;</h1>
+        <p class="mainFirstParagraf Inter">
+          Справжній український рок, який гуркоче в серці
+        </p>
+        <p class="mainSecondParagraf Inter">
+          &lt;&lt;Грим та Грім&gt;&gt; - це поєднання
+          <span>потужних</span> гітарних рифів, чесних текстів і вибухової
+          енергії сцени. Ми граємо для тих, хто цінує живий звук, свободу та
+          силу музики.
+        </p>
+        <p class="mainSecondParagraf Inter">
+          <span>Наші концерти</span> - це завжди контакт з залом,драйв і
+          емоції.Приєднуйся до нас на найближчих виступах і відчуй цей саунд
+          наживо!
+        </p>
+        <button class="popup-trigger glow-btn openPopup" type="submit">
+          Заказати квиток
+        </button>
+      </div>
+    </main>
+    <div id="popup" class="popup">
+      <div class="popup-content">
+        <span id="closePopup" class="close">&times;</span>
+        <h2>Замовлення квитка</h2>
+        <form id="ticketForm">
+          <label>Ім'я:</label>
+          <input type="text" id="name" required />
+
+          <label>Email:</label>
+          <input type="email" id="email" required />
+
+          <label>Тип квитка:</label>
+          <select id="ticketType" required>
+            <option value="">Оберіть тип квитка</option>
+            <option value="standard">Стандарт</option>
+            <option value="vip">VIP</option>
+          </select>
+
+          <button class="popup-trigger" type="submit">Заказати квиток</button>
+        </form>
+      </div>
+    </div>
+    <section id="table">
+      <table class="Inter">
+        <tr>
+          <th>Місто/Заклад</th>
+          <th>К-сть місць</th>
+          <th>Дата і час</th>
+          <th></th>
+        </tr>
+        <tr>
+          <td>Київ - Docker-G Pub</td>
+          <td>250</td>
+          <td>25.10.2025, 19:00</td>
+          <td>
+            <button class="popup-trigger openPopup" type="submit">
+              Заказати квиток
+            </button>
+          </td>
+        </tr>
+        <tr>
+          <td>Львів - !FESTrepublic</td>
+          <td>400</td>
+          <td>01.11.2025, 20:00</td>
+          <td>
+            <button class="popup-trigger openPopup" type="submit">
+              Заказати квиток
+            </button>
+          </td>
+        </tr>
+        <tr>
+          <td>Одеса - Зелен театр</td>
+          <td>700</td>
+          <td>09.11.2025, 19:30</td>
+          <td>
+            <button class="popup-trigger openPopup" type="submit">
+              Заказати квиток
+            </button>
+          </td>
+        </tr>
+        <tr>
+          <td>Харків - ArtZavod</td>
+          <td>500</td>
+          <td>16.11.2025, 19:00</td>
+          <td>
+            <button class="popup-trigger openPopup" type="submit">
+              Заказати квиток
+            </button>
+          </td>
+        </tr>
+      </table>
+    </section>
+    <section id="cards">
+      <h1 style="text-align: center" class="Montserrat">Учасники гурту</h1>
+      <div class="cardsDisplay">
+        <div class="card Inter">
+          <img src="images/Gitaryst.jpg" height="250px" alt="Album 1" />
+          <p class="cardHeader">Максим - гітара</p>
+        </div>
+        <div class="card Inter">
+          <img src="images/Vocalist.jpg" height="250px" alt="Album 2" />
+          <p class="cardHeader">Олена - вокал</p>
+        </div>
+        <div class="card Inter">
+          <img src="images/Drummer.jpg" height="250px" alt="Album 3" />
+          <p class="cardHeader">Тарас - барабани</p>
+        </div>
+      </div>
+    </section>
+    <section id="aboutUs" class="Inter">
+      <div class="displayCenter">
+        <h1 class="Montserrat">Про нас</h1>
+        <img
+          src="images/mainImages.jpg"
+          style="float: right"
+          alt="Гурт Грим та Грім"
+          height="170px"
+          width="330px"
+        />
+        <p>
+          &lt;&lt;Грим та Грім&gt;&gt; - це український рок-гурт, створений у
+          2015 році. Наш стиль поєднує класичний рок з сучасними елементами, що
+          створює унікальне звучання. Ми прагнемо донести через музику важливі
+          соціальні та особисті теми, надихаючи слухачів на зміни.
+        </p>
+        <p>
+          За час існування гурту ми випустили три студійні альбоми та провели
+          численні концерти по всій Україні. Наша музика отримала визнання як
+          серед критиків, так і серед фанатів, що підтверджується нагородами та
+          позитивними відгуками.
+        </p>
+        <p>
+          Ми віримо в силу музики як засобу об'єднання людей і вираження емоцій.
+          Приєднуйтесь до нашої спільноти та слідкуйте за новинами на офіційних
+          сторінках гурту в соціальних мережах.
+        </p>
+      </div>
+    </section>
+    <section style="text-align: center" id="form" class="Inter">
+      <div class="displayCenter">
+        <h1>Зв'язатися з нами</h1>
+        <p>Хочеш заказати виступ або маєш питання?Пиши</p>
+        <img
+          src="images/mainImages.jpg"
+          height="250px"
+          width="350px"
+          style="float: right"
+          alt=""
+        />
+        <form
+          id="mainForm"
+          class="Inter"
+          method="GET"
+          action="https://httpbin.org/get"
+        >
+          <div class="inputRow">
+            <div class="input-group">
+              <label class="label">Ім'я</label>
+              <input
+                autocomplete="off"
+                name="Name"
+                id="Name"
+                class="input"
+                type="text"
+              />
+              <div></div>
+            </div>
+            <div class="input-group">
+              <label class="label">Email</label>
+              <input
+                autocomplete="off"
+                name="Email"
+                id="Email"
+                class="input"
+                type="email"
+              />
+              <div></div>
+            </div>
+          </div>
+          <textarea placeholder="Ваше повідомлення" required></textarea>
+          <button type="submit" style="float: left">Відправити</button>
+        </form>
+      </div>
+    </section>
+    <footer>
+      <div class="positionRight">
+        <p>© 2025 Гурт &lt;&lt;Грим та Грім&gt;&gt;. Всі права захищені.</p>
+        <p>booking@lottoplay.team +38(099) 123-45-67</p>
+      </div>
+      <p style="float: right">Instagram &bull; YouTube &bull; Facebook</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
